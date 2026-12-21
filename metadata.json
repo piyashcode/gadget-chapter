@@ -1,0 +1,6 @@
+{
+  "name": "Gadget Chapter",
+  "description": "Curated electronics storefront and independent tech journal for wireless audio, cameras, laptops, and smart devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
